@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RandomNetworks.probability_table",
+    "RandomNetworks.limiting_probabilities",
+    "RandomNetworks.quantitative_core_windows",
+    "RandomNetworks.joint_poisson_window"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
